@@ -1,2 +1,2 @@
 Welcome to the Practice wiki!
-yes, this if a practice file
+yes, this is a practice file
